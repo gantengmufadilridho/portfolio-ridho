@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridho Mufadil | Junior Programmer & Web Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Navbar (Simplified) -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-box">R</span>
+                <span class="logo-text">Ridho.</span>
+            </a>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#tentang" class="nav-link">Tentang</a>
+                <a href="#keahlian" class="nav-link">Keahlian</a>
+                <a href="#proyek" class="nav-link">Proyek</a>
+                <a href="#pengalaman" class="nav-link">Pengalaman</a>
+                <a href="#kontak" class="nav-link">Kontak</a>
+            </div>
+            
+            <a href="#" class="btn-download-cv" download>
+                <i class="fas fa-download"></i> Download CV
+            </a>
+            
+            <button class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image" data-aos="fade-right">
+                    <div class="image-wrapper">
+                        <img src="assets/images/profile.jpg" alt="Ridho Mufadil" onerror="this.src='https://ui-avatars.com/api/?name=Ridho+Mufadil&size=400&background=3B82F6&color=fff'">
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-user"></i> RIDHO
+                    </div>
+                </div>
+                
+                <div class="hero-text" data-aos="fade-left">
+                    <span class="greeting">● Hello, I'm</span>
+                    <h1>Ridho Mufadil</h1>
+                    <h2 class="typing-text">Junior Programmer & Web Designer</h2>
+                    <p>Saya adalah junior programmer dan designer web yang berdedikasi untuk menjadi pembuat game, web, aplikasi, dan mendesign suatu projek besar lainnya. Saya senang belajar hal baru, memecahkan masalah, dan mewujudkan ide menjadi sebuah karya digital yang bermanfaat.</p>
+                    
+                    <div class="social-links">
+                        <a href="mailto:ridhomufadil1@gmail.com"><i class="fas fa-envelope"></i></a>
+                        <a href="https://wa.me/6289505625807" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section class="section tentang" id="tentang">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3><i class="fas fa-user"></i> Tentang Saya</h3>
+            </div>
+            
+            <div class="tentang-card" data-aos="fade-up">
+                <div class="tentang-left">
+                    <div class="icon-box">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Tentang Saya</h3>
+                    <p>Saya siswa kelas 11 RPL di SMK ICB Cinta Teknika yang memiliki passion di bidang pengembangan web dan desain antarmuka. Saya selalu berusaha memberikan hasil terbaik dalam setiap proyek yang saya kerjakan, serta terus mengasah kemampuan untuk berkembang menjadi developer profesional di masa depan.</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-code"></i></div>
+                        <h4>2+</h4>
+                        <span>Proyek Selesai</span>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-calendar"></i></div>
+                        <h4>1+</h4>
+                        <span>Tahun Belajar</span>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                        <h4>100%</h4>
+                        <span>Komitmen</span>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-rocket"></i></div>
+                        <h4>Selalu</h4>
+                        <span>Siap Belajar</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prinsip Kerja -->
+            <div class="prinsip-card" data-aos="fade-up">
+                <div class="prinsip-header">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Prinsip Kerja</h3>
+                </div>
+                <p>Saya selalu berkomitmen untuk bekerja secara disiplin, bertanggung jawab, dan teliti dalam setiap tugas yang diberikan. Saya percaya bahwa setiap tantangan merupakan kesempatan untuk belajar dan meningkatkan kemampuan. Saya berusaha menyelesaikan pekerjaan tepat waktu, terbuka terhadap masukan, mampu bekerja sama dalam tim maupun secara mandiri, serta terus mengembangkan keterampilan di bidang pemrograman, desain antarmuka, dan teknologi informasi. Dengan semangat belajar yang tinggi, saya siap menghadapi berbagai tantangan di dunia kerja maupun pengembangan perangkat lunak.</p>
+            </div>
+
+            <!-- Nilai-Nilai Kerja -->
+            <div class="nilai-section" data-aos="fade-up">
+                <div class="nilai-header">
+                    <i class="fas fa-star"></i>
+                    <h3>Nilai-Nilai Kerja</h3>
+                </div>
+                <div class="nilai-grid">
+                    <div class="nilai-item">
+                        <div class="nilai-icon"><i class="fas fa-clock"></i></div>
+                        <p>Disiplin dan bertanggung jawab</p>
+                    </div>
+                    <div class="nilai-item">
+                        <div class="nilai-icon"><i class="fas fa-handshake"></i></div>
+                        <p>Jujur serta menjaga profesionalisme</p>
+                    </div>
+                    <div class="nilai-item">
+                        <div class="nilai-icon"><i class="fas fa-search"></i></div>
+                        <p>Teliti dalam mengerjakan setiap tugas</p>
+                    </div>
+                    <div class="nilai-item">
+                        <div class="nilai-icon"><i class="fas fa-users"></i></div>
+                        <p>Mampu bekerja secara individu maupun dalam tim</p>
+                    </div>
+                    <div class="nilai-item">
+                        <div class="nilai-icon"><i class="fas fa-fire"></i></div>
+                        <p>Memiliki semangat belajar dan berkembang</p>
+                    </div>
+                    <div class="nilai-item">
+                        <div class="nilai-icon"><i class="fas fa-brain"></i></div>
+                        <p>Mampu menganalisis serta menyelesaikan masalah</p>
+                    </div>
+                    <div class="nilai-item">
+                        <div class="nilai-icon"><i class="fas fa-award"></i></div>
+                        <p>Mengutamakan kualitas hasil kerja</p>
+                    </div>
+                    <div class="nilai-item">
+                        <div class="nilai-icon"><i class="fas fa-bullseye"></i></div>
+                        <p>Menghargai waktu dan mampu bekerja sesuai target</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian Section -->
+    <section class="section keahlian" id="keahlian">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3><i class="fas fa-th-large"></i> Keahlian Saya</h3>
+            </div>
+            
+            <!-- Skills by Category -->
+            <div class="skills-categories">
+                <!-- Front-End -->
+                <div class="skill-category" data-aos="fade-up">
+                    <div class="category-header">
+                        <div class="category-icon frontend"><i class="fas fa-palette"></i></div>
+                        <h3>Front-End</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon js"><i class="fab fa-js"></i></div>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon responsive"><i class="fas fa-mobile-alt"></i></div>
+                            <span>Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Back-End -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-header">
+                        <div class="category-icon backend"><i class="fas fa-server"></i></div>
+                        <h3>Back-End</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon php"><i class="fab fa-php"></i></div>
+                            <span>PHP</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon laravel"><i class="fab fa-laravel"></i></div>
+                            <span>Laravel</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon mysql"><i class="fas fa-database"></i></div>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon node"><i class="fab fa-node-js"></i></div>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon composer"><i class="fas fa-box"></i></div>
+                            <span>Composer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-header">
+                        <div class="category-icon tools"><i class="fas fa-tools"></i></div>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon vscode"><i class="fas fa-code"></i></div>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon figma"><i class="fab fa-figma"></i></div>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon github"><i class="fab fa-github"></i></div>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon xampp"><i class="fas fa-server"></i></div>
+                            <span>XAMPP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tingkat Kemampuan -->
+            <div class="tingkat-kemampuan" data-aos="fade-up">
+                <h3><i class="fas fa-chart-bar"></i> Tingkat Kemampuan</h3>
+                <div class="progress-grid">
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>HTML5</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>CSS3</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>PHP</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Laravel</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="70"></div>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Figma</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="75"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teknologi yang Dipelajari -->
+    <section class="section teknologi" id="teknologi">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3><i class="fas fa-microchip"></i> Teknologi yang Dipelajari</h3>
+            </div>
+            
+            <div class="tech-logos" data-aos="fade-up">
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon html"><i class="fab fa-html5"></i></div>
+                    <span>HTML</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon css"><i class="fab fa-css3-alt"></i></div>
+                    <span>CSS</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon js"><i class="fab fa-js"></i></div>
+                    <span>JavaScript</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon php"><i class="fab fa-php"></i></div>
+                    <span>PHP</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon laravel"><i class="fab fa-laravel"></i></div>
+                    <span>Laravel</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon mysql"><i class="fas fa-database"></i></div>
+                    <span>MySQL</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon node"><i class="fab fa-node-js"></i></div>
+                    <span>Node.js</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon git"><i class="fab fa-git-alt"></i></div>
+                    <span>Git</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon github"><i class="fab fa-github"></i></div>
+                    <span>GitHub</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon composer"><i class="fas fa-box"></i></div>
+                    <span>Composer</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon figma"><i class="fab fa-figma"></i></div>
+                    <span>Figma</span>
+                </div>
+                <div class="tech-logo-item">
+                    <div class="tech-logo-icon vscode"><i class="fas fa-code"></i></div>
+                    <span>VS Code</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyek Section -->
+    <section class="section proyek" id="proyek">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3><i class="fas fa-folder-open"></i> Proyek Saya</h3>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-cash-register"></i>
+                        </div>
+                        <span class="badge-role">3-4 Role</span>
+                    </div>
+                    <div class="project-content">
+                        <h4>Aplikasi/Web Kasir</h4>
+                        <p class="roles">Customer • Kasir • Admin • Owner (Opsional)</p>
+                        <p class="desc">Web kasir online dengan sistem multi role untuk memudahkan transaksi penjualan dan manajemen toko secara efisien.</p>
+                        
+                        <div class="features">
+                            <p><strong>Fitur Utama:</strong></p>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Login multi role</li>
+                                <li><i class="fas fa-check"></i> Transaksi pembelian online</li>
+                                <li><i class="fas fa-check"></i> Manajemen produk</li>
+                                <li><i class="fas fa-check"></i> Laporan penjualan</li>
+                                <li><i class="fas fa-check"></i> Manajemen pengguna</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>PHP</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>Laravel</span>
+                            <span>Composer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <span class="badge-role">Web App</span>
+                    </div>
+                    <div class="project-content">
+                        <h4>PPDB Siswa</h4>
+                        <p class="desc">Sistem Penerimaan Peserta Didik Baru secara online untuk siswa yang ingin mendaftar di SMK ICB Cinta Teknika.</p>
+                        
+                        <div class="features">
+                            <p><strong>Fitur Utama:</strong></p>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Pendaftaran siswa baru</li>
+                                <li><i class="fas fa-check"></i> Upload berkas</li>
+                                <li><i class="fas fa-check"></i> Verifikasi data</li>
+                                <li><i class="fas fa-check"></i> Informasi pendaftaran</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>PHP</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-note" data-aos="fade-up">
+                <p><i class="fas fa-star"></i> Saya membuat web tersebut dengan serius tanpa adanya mengeluh tentang tugasnya walaupun kadang sering error tapi tekad saya untuk menyelesaikan proyek tersebut sangat besar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman Section -->
+    <section class="section pengalaman" id="pengalaman">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3><i class="fas fa-briefcase"></i> Pengalaman</h3>
+            </div>
+            
+            <div class="experience-grid">
+                <div class="exp-card" data-aos="fade-up">
+                    <div class="exp-icon"><i class="fas fa-bug"></i></div>
+                    <h4>Debugging & Problem Solving</h4>
+                    <p>Saya terbiasa menganalisis dan memperbaiki berbagai error yang muncul selama proses pengembangan website. Setiap masalah menjadi kesempatan bagi saya untuk memahami penyebabnya dan menemukan solusi yang tepat sehingga kemampuan debugging saya terus berkembang.</p>
+                </div>
+                
+                <div class="exp-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="exp-icon"><i class="fas fa-book"></i></div>
+                    <h4>Belajar Membaca Dokumentasi</h4>
+                    <p>Saya membiasakan diri membaca dokumentasi resmi maupun referensi dari internet untuk memahami cara kerja suatu teknologi, framework, atau library yang sedang saya pelajari.</p>
+                </div>
+                
+                <div class="exp-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="exp-icon"><i class="fas fa-clock"></i></div>
+                    <h4>Bekerja Sesuai Deadline</h4>
+                    <p>Saya berusaha menyelesaikan setiap proyek dan tugas tepat waktu dengan mengatur prioritas pekerjaan serta tetap menjaga kualitas hasil yang dikerjakan.</p>
+                </div>
+                
+                <div class="exp-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="exp-icon"><i class="fas fa-users"></i></div>
+                    <h4>Kerja Sama Tim</h4>
+                    <p>Saya memiliki pengalaman bekerja sama dalam mengerjakan proyek sekolah, saling berdiskusi, berbagi ide, dan membantu menyelesaikan permasalahan yang dihadapi tim.</p>
+                </div>
+                
+                <div class="exp-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="exp-icon"><i class="fas fa-comments"></i></div>
+                    <h4>Komunikasi</h4>
+                    <p>Saya terus melatih kemampuan komunikasi agar dapat menyampaikan ide, menerima masukan, dan berdiskusi dengan baik selama proses pengerjaan proyek.</p>
+                </div>
+                
+                <div class="exp-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="exp-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h4>Semangat Belajar</h4>
+                    <p>Saya memiliki rasa ingin tahu yang tinggi terhadap dunia teknologi. Saya senang mempelajari hal-hal baru, mencoba berbagai tools, serta terus mengembangkan kemampuan di bidang pemrograman dan desain web.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pendidikan Section -->
+    <section class="section pendidikan" id="pendidikan">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3><i class="fas fa-graduation-cap"></i> Pendidikan & Sertifikat</h3>
+            </div>
+            
+            <div class="edu-grid">
+                <div class="edu-card" data-aos="fade-right">
+                    <div class="edu-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Pendidikan</h4>
+                    </div>
+                    <h3>SMK ICB Cinta Teknika</h3>
+                    <p class="major">Jurusan: RPL (Rekayasa Perangkat Lunak)</p>
+                    <p class="period"><i class="fas fa-calendar"></i> 2023 - Sampai Sekarang (Kelas 11)</p>
+                    <span class="status">Belum Lulus</span>
+                </div>
+                
+                <div class="cert-card" id="sertifikat" data-aos="fade-left">
+                    <div class="cert-header">
+                        <i class="fas fa-certificate"></i>
+                        <h4>Sertifikat</h4>
+                    </div>
+                    <h3>Sedang dalam Proses</h3>
+                    <p>Saat ini saya sedang aktif mempelajari berbagai teknologi pemrograman dan berencana mengikuti pelatihan maupun sertifikasi di bidang Web Development untuk meningkatkan kompetensi saya.</p>
+                    <div class="cert-badge">
+                        <i class="fas fa-hourglass-half"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prestasi Section -->
+            <div class="prestasi-card" data-aos="fade-up">
+                <div class="prestasi-header">
+                    <i class="fas fa-trophy"></i>
+                    <h4>Prestasi</h4>
+                </div>
+                <div class="prestasi-content">
+                    <div class="prestasi-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <p>Saat ini saya masih fokus membangun pengalaman melalui berbagai proyek pengembangan website dan terus meningkatkan kemampuan di bidang pemrograman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section class="section kontak" id="kontak">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3><i class="fas fa-envelope"></i> Kontak Saya</h3>
+            </div>
+            
+            <div class="kontak-grid">
+                <div class="kontak-card" data-aos="fade-up">
+                    <div class="kontak-icon"><i class="fas fa-envelope"></i></div>
+                    <h4>Email</h4>
+                    <p>ridhomufadil1@gmail.com</p>
+                </div>
+                
+                <div class="kontak-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="kontak-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h4>WhatsApp</h4>
+                    <p>089505625807</p>
+                </div>
+                
+                <div class="kontak-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="kontak-icon"><i class="fab fa-github"></i></div>
+                    <h4>GitHub</h4>
+                    <p>Belum Punya</p>
+                </div>
+                
+                <div class="kontak-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="kontak-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h4>LinkedIn</h4>
+                    <p>Belum Punya</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Ridho Mufadil. All Rights Reserved. Built with <i class="fas fa-heart" style="color: #ef4444;"></i></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
