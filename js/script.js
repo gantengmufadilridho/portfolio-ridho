@@ -222,7 +222,7 @@ function initProfileManager() {
     const cropPhotoWrapper = document.getElementById('cropPhotoWrapper');
     const cropBox = document.getElementById('cropBox');
     
-    const DEFAULT_IMAGE = 'https://api.dicebear.com/7.x/avataaars/svg?seed=RidhoMufadil&backgroundColor=b6e3f4';
+    const DEFAULT_IMAGE = 'assets/images/profile.jpeg';
     const DEFAULT_SIZE = 320;
     
     let tempImageData = null;
