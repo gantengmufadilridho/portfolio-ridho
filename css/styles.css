@@ -1865,3 +1865,121 @@ h1, h2, h3, h4 {
         padding: 25px;
     }
 }
+
+/* ==========================================
+   SOFT SKILLS SECTION
+   ========================================== */
+.soft-skills-section {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    margin-top: 30px;
+}
+
+.soft-skills-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: var(--primary);
+}
+
+.soft-skills-header i {
+    font-size: 28px;
+}
+
+.soft-skills-header h3 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.soft-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.soft-skill-card {
+    background: var(--bg-light);
+    padding: 25px;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.soft-skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-lighter);
+    background: white;
+}
+
+.soft-skill-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.soft-skill-card:hover .soft-skill-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Icon Colors */
+.soft-skill-icon.problem-solving {
+    background: linear-gradient(135deg, #8B5CF6, #A78BFA);
+}
+
+.soft-skill-icon.fast-learner {
+    background: linear-gradient(135deg, #10B981, #34D399);
+}
+
+.soft-skill-icon.teamwork {
+    background: linear-gradient(135deg, #3B82F6, #60A5FA);
+}
+
+.soft-skill-icon.responsibility {
+    background: linear-gradient(135deg, #F59E0B, #FBBF24);
+}
+
+.soft-skill-icon.debugging {
+    background: linear-gradient(135deg, #EF4444, #F87171);
+}
+
+.soft-skill-card h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+.soft-skill-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--text-gray);
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .soft-skills-section {
+        padding: 25px 20px;
+    }
+    
+    .soft-skills-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .soft-skill-card {
+        padding: 20px;
+    }
+}
